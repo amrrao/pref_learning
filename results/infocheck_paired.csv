@@ -1,0 +1,5 @@
+comparison,T,median ratio err(current)/err(frozen) (mean±std over seeds),frac shoppers where frozen lower (mean±std)
+"adaptive A-opt (A at current θ̂) vs adaptive A-opt (A frozen, default)",50,1.020 ± 0.053,0.53 ± 0.03
+"adaptive A-opt (A at current θ̂) vs adaptive A-opt (A frozen, default)",300,1.041 ± 0.164,0.50 ± 0.12
+"adaptive D-opt (A at current θ̂) vs adaptive D-opt (A frozen, default)",50,0.963 ± 0.070,0.49 ± 0.06
+"adaptive D-opt (A at current θ̂) vs adaptive D-opt (A frozen, default)",300,0.971 ± 0.072,0.45 ± 0.06

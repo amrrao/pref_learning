@@ -1,0 +1,5 @@
+threshold,rule,linear fit,log-log slope,
+absolute 0.5,uniform,n/a (some runs never reach the threshold within T),,
+absolute 0.5,adapt_A,questions ≈ -104.9 + 35.75·d (R² = 0.939),log-log slope = 1.60,
+relative 0.25,uniform,n/a (some runs never reach the threshold within T),,
+relative 0.25,adapt_A,questions ≈ -34.1 + 24.41·d (R² = 0.969),log-log slope = 1.15,

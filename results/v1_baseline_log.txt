@@ -1,0 +1,46 @@
+shopper 1/40
+shopper 2/40
+shopper 3/40
+shopper 4/40
+shopper 5/40
+shopper 6/40
+shopper 7/40
+shopper 8/40
+shopper 9/40
+shopper 10/40
+shopper 11/40
+shopper 12/40
+shopper 13/40
+shopper 14/40
+shopper 15/40
+shopper 16/40
+shopper 17/40
+shopper 18/40
+shopper 19/40
+shopper 20/40
+shopper 21/40
+shopper 22/40
+shopper 23/40
+shopper 24/40
+shopper 25/40
+shopper 26/40
+shopper 27/40
+shopper 28/40
+shopper 29/40
+shopper 30/40
+shopper 31/40
+shopper 32/40
+shopper 33/40
+shopper 34/40
+shopper 35/40
+shopper 36/40
+shopper 37/40
+shopper 38/40
+shopper 39/40
+shopper 40/40
+rule                       err@50  err@300   pairs to err<0.5 leave rate
+random pairs                0.554    0.234                 32       0.30
+adaptive (D-optimal)        0.360    0.172                 15       0.20
+real 134.02
+user 131.02
+sys 0.22

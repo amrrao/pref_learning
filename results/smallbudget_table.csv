@@ -1,0 +1,10 @@
+rule,k,products viewed (10k),relative error after 10 questions (median; mean±std over seeds),absolute error after 10 questions,leave rate
+"random, k=2",2,20,0.567 ± 0.056,0.999 ± 0.110,0.286 ± 0.004
+"random, k=3",3,30,0.534 ± 0.032,0.910 ± 0.044,0.183 ± 0.005
+"random, k=15",15,150,0.399 ± 0.027,0.704 ± 0.042,0.023 ± 0.002
+"adaptive D-opt, k=2 (exhaustive)",2,20,0.423 ± 0.043,0.734 ± 0.058,0.218 ± 0.013
+"adaptive D-opt, k=3 (exhaustive)",3,30,0.380 ± 0.017,0.667 ± 0.060,0.172 ± 0.011
+"adaptive D-opt, k=15 (greedy)",15,150,0.349 ± 0.028,0.627 ± 0.057,0.073 ± 0.008
+"adaptive A-opt, k=2 (exhaustive)",2,20,0.419 ± 0.029,0.716 ± 0.062,0.237 ± 0.018
+"adaptive A-opt, k=3 (exhaustive)",3,30,0.416 ± 0.036,0.696 ± 0.072,0.181 ± 0.012
+"adaptive A-opt, k=15 (greedy)",15,150,0.356 ± 0.018,0.607 ± 0.033,0.068 ± 0.006

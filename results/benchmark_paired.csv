@@ -1,0 +1,11 @@
+comparison,T,median ratio err(other)/err(adaptive A) (mean±std over seeds),frac shoppers where adaptive A lower (mean±std)
+uniform (= random pairs) vs adaptive A-opt,50,1.339 ± 0.104,0.70 ± 0.04
+uniform (= random pairs) vs adaptive A-opt,300,1.519 ± 0.284,0.72 ± 0.04
+"static A-opt, θ0=θ* (oracle) vs adaptive A-opt",50,1.104 ± 0.120,0.59 ± 0.09
+"static A-opt, θ0=θ* (oracle) vs adaptive A-opt",300,1.078 ± 0.103,0.54 ± 0.07
+"static A-opt, ‖θ0−θ*‖=1 vs adaptive A-opt",50,1.151 ± 0.112,0.63 ± 0.09
+"static A-opt, ‖θ0−θ*‖=1 vs adaptive A-opt",300,1.137 ± 0.107,0.56 ± 0.06
+"static A-opt, θ0=0 vs adaptive A-opt",50,1.189 ± 0.174,0.60 ± 0.08
+"static A-opt, θ0=0 vs adaptive A-opt",300,1.246 ± 0.175,0.64 ± 0.11
+adaptive D-opt vs adaptive A-opt,50,1.055 ± 0.096,0.55 ± 0.06
+adaptive D-opt vs adaptive A-opt,300,1.033 ± 0.136,0.52 ± 0.11

@@ -1,0 +1,8 @@
+rule \ estimator,(a) choice only,(c) full DDM,(b) threshold (slow/fast)
+close (min |θ̂'Δx|),114.1 ± 38.4,51.9 ± 32.4,129.2 ± 29.4
+"extreme (max |θ̂'Δx|, ‖Δx‖ > median)",>T in 5/5 seeds,>T in 5/5 seeds,>T in 5/5 seeds
+close-10% (random among 10% smallest |θ̂'Δx|),173.6 ± 30.3,81.4 ± 23.1,143.3 ± 31.6
+"extreme-10% (random among 10% largest |θ̂'Δx|, ‖Δx‖ > median)",>T in 5/5 seeds,70.3 ± 10.2,>T in 5/5 seeds
+random,107.4 ± 29.4,31.8 ± 3.9,104.0 ± 25.1
+"A-opt, choice info",46.9 ± 9.3,17.9 ± 3.5,53.4 ± 12.1
+"A-opt, joint (choice, RT) info",104.5 ± 11.9,13.5 ± 1.7,98.6 ± 20.8

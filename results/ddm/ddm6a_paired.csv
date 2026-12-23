@@ -1,0 +1,13 @@
+world,estimator,T,median ratio rel err(estimator)/rel err(choice only),frac shoppers where estimator lower
+ddm,(b) threshold,50,0.977 ± 0.047,0.57 ± 0.10
+ddm,(b) threshold,300,0.975 ± 0.029,0.59 ± 0.08
+ddm,(c) full DDM,50,0.615 ± 0.040,0.82 ± 0.09
+ddm,(c) full DDM,300,0.538 ± 0.040,0.88 ± 0.07
+ddm,"(c) full DDM, a estimated",50,0.653 ± 0.052,0.80 ± 0.06
+ddm,"(c) full DDM, a estimated",300,0.560 ± 0.062,0.88 ± 0.05
+lognormal,(b) threshold,50,0.913 ± 0.046,0.69 ± 0.09
+lognormal,(b) threshold,300,0.949 ± 0.041,0.66 ± 0.11
+lognormal,(c) full DDM,50,0.746 ± 0.102,0.69 ± 0.07
+lognormal,(c) full DDM,300,1.054 ± 0.179,0.48 ± 0.11
+lognormal,"(c) full DDM, a estimated",50,0.762 ± 0.057,0.72 ± 0.08
+lognormal,"(c) full DDM, a estimated",300,0.852 ± 0.051,0.63 ± 0.07

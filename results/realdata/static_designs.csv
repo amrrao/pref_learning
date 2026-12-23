@@ -1,0 +1,9 @@
+design,median true tr(Sigma_D(theta*)^-1),max FW rel. duality gap,all converged,median FW iters,median support (D>1e-4)
+uniform (= random pairs),466.3770050728073
+"popularity, θ0=θ*",593.9290740931284
+"popularity, ‖θ0−θ*‖=1",688.9075581116751
+"static A-opt, θ0=θ* (oracle)",275.77381577831653,9.998395797984455e-07,True,2601.5,26.0
+"static A-opt, ‖θ0−θ*‖=0.5",284.31807362279415,9.99861486941489e-07,True,2518.5,25.0
+"static A-opt, ‖θ0−θ*‖=1",300.2252532272333,9.998855536141706e-07,True,2252.0,25.0
+"static A-opt, ‖θ0−θ*‖=2",339.2966357222573,9.999688871712898e-07,True,2174.0,25.0
+"static A-opt, θ0=0",300.47584134881276,9.999911214332343e-07,True,2757.5,27.0

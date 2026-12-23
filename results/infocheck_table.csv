@@ -1,0 +1,5 @@
+rule,rel err@50 (median; mean±std over seeds),rel err@300 (median; mean±std over seeds),questions to stay rel<0.25 (median),frac shoppers never rel<0.25,abs err@50,abs err@300,questions to stay abs<0.5 (median),frac shoppers never abs<0.5,leave rate
+"adaptive A-opt (A frozen, default)",0.224 ± 0.022,0.097 ± 0.011,70.3 ± 8.8,0.01 ± 0.03,0.394 ± 0.045,0.165 ± 0.017,46.2 ± 8.9,0.00 ± 0.00,0.237 ± 0.018
+adaptive A-opt (A at current θ̂),0.217 ± 0.025,0.093 ± 0.006,58.6 ± 11.4,0.02 ± 0.01,0.393 ± 0.033,0.160 ± 0.015,44.3 ± 5.9,0.01 ± 0.01,0.241 ± 0.018
+"adaptive D-opt (A frozen, default)",0.239 ± 0.021,0.104 ± 0.007,78.2 ± 7.4,0.02 ± 0.02,0.420 ± 0.035,0.176 ± 0.013,57.9 ± 13.4,0.01 ± 0.01,0.218 ± 0.013
+adaptive D-opt (A at current θ̂),0.227 ± 0.023,0.098 ± 0.011,69.1 ± 12.3,0.02 ± 0.01,0.387 ± 0.040,0.177 ± 0.025,51.4 ± 10.7,0.01 ± 0.01,0.219 ± 0.013
