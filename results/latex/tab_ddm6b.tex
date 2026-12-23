@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Questions until the relative error stays below 0.25, question rule $\times$ estimator (synthetic DDM shoppers, $a=1$, $t_0=0.3$, $T=300$).}
+\label{tab:ddm6b}
+\begin{tabular}{lccc}
+\toprule
+rule & (a) choice only & (c) full DDM & (b) threshold (slow/fast) \\
+\midrule
+close: $\min|\hat\theta^\top\Delta x|$ & $114.1 \pm 38.4$ & $51.9 \pm 32.4$ & $129.2 \pm 29.4$ \\
+extreme: $\max|\hat\theta^\top\Delta x|$, $\|\Delta x\|>$ median & n.r.\ (5/5) & n.r.\ (5/5) & n.r.\ (5/5) \\
+close-10\%: random among 10\% smallest $|\hat\theta^\top\Delta x|$\textsuperscript{\dag} & $173.6 \pm 30.3$ & $81.4 \pm 23.1$ & $143.3 \pm 31.6$ \\
+extreme-10\%: random among 10\% largest $|\hat\theta^\top\Delta x|$, $\|\Delta x\|>$ median\textsuperscript{\dag} & n.r.\ (5/5) & $70.3 \pm 10.2$ & n.r.\ (5/5) \\
+random & $107.4 \pm 29.4$ & $31.8 \pm 3.9$ & $104.0 \pm 25.1$ \\
+A-opt, choice information & $46.9 \pm 9.3$ & $17.9 \pm 3.5$ & $53.4 \pm 12.1$ \\
+A-opt, joint (choice, RT) information & $104.5 \pm 11.9$ & $13.5 \pm 1.7$ & $98.6 \pm 20.8$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Median over 40 shoppers per seed, mean $\pm$ std over 5 seeds. n.r.\ ($m/5$): not reached within $T$ in $m$ of 5 seeds. \textsuperscript{\dag}Diversity-controlled variants (uniform draw among the 10\% closest / most extreme pairs), not part of the original rule set.}
+\end{table}

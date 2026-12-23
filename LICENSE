@@ -2,5 +2,6 @@ License: TBD (placeholder)
 
 Copyright (c) 2026 the authors. All rights reserved until a license is chosen.
 
-The bundled dataset data/imports-85.* is the UCI Machine Learning Repository "Automobile" dataset
-(J. Schlimmer, 1987), distributed by UCI under CC BY 4.0; it is not covered by this placeholder.
+The bundled dataset data/imports-85.* is the UCI Machine Learning Repository "Automobile" dataset,
+licensed under CC BY 4.0 and not covered by this placeholder. Citation:
+Schlimmer, J. (1985). Automobile [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5B01C

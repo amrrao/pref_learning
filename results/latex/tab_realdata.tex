@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Real UCI car catalog ($d=10$, $T=1000$; $\theta^*$ is a hedonic-regression proxy, not estimated from choices).}
+\label{tab:realdata}
+\begin{tabular}{lccccccc}
+\toprule
+rule & rel.\ @50 & rel.\ @1000 & frac.\ never rel.\ $<0.25$ & pred.\ @50 & pred.\ @1000 & top-1 @50 & top-1 @1000 \\
+\midrule
+uniform (random pairs) & $0.832 \pm 0.042$ & $0.313 \pm 0.015$ & $0.73 \pm 0.07$ & $0.736 \pm 0.042$ & $0.210 \pm 0.022$ & $0.37 \pm 0.05$ & $0.76 \pm 0.05$ \\
+popularity, $\theta_0=\theta^*$ & $0.884 \pm 0.034$ & $0.367 \pm 0.040$ & $0.79 \pm 0.07$ & $0.803 \pm 0.059$ & $0.237 \pm 0.018$ & $0.36 \pm 0.08$ & $0.80 \pm 0.04$ \\
+popularity, $\|\theta_0-\theta^*\|=1$ & $0.870 \pm 0.030$ & $0.393 \pm 0.028$ & $0.90 \pm 0.03$ & $0.830 \pm 0.062$ & $0.271 \pm 0.019$ & $0.42 \pm 0.08$ & $0.78 \pm 0.08$ \\
+static A-opt, $\theta_0=\theta^*$ (oracle) & $0.814 \pm 0.042$ & $0.252 \pm 0.013$ & $0.52 \pm 0.04$ & $0.742 \pm 0.052$ & $0.193 \pm 0.016$ & $0.34 \pm 0.06$ & $0.75 \pm 0.04$ \\
+static A-opt, $\|\theta_0-\theta^*\|=0.5$ & $0.793 \pm 0.037$ & $0.255 \pm 0.030$ & $0.53 \pm 0.14$ & $0.721 \pm 0.054$ & $0.186 \pm 0.008$ & $0.31 \pm 0.04$ & $0.77 \pm 0.05$ \\
+static A-opt, $\|\theta_0-\theta^*\|=1$ & $0.783 \pm 0.027$ & $0.263 \pm 0.024$ & $0.52 \pm 0.09$ & $0.715 \pm 0.057$ & $0.197 \pm 0.007$ & $0.38 \pm 0.10$ & $0.77 \pm 0.12$ \\
+static A-opt, $\|\theta_0-\theta^*\|=2$ & $0.844 \pm 0.015$ & $0.283 \pm 0.011$ & $0.64 \pm 0.05$ & $0.817 \pm 0.034$ & $0.217 \pm 0.016$ & $0.29 \pm 0.07$ & $0.78 \pm 0.06$ \\
+static A-opt, $\theta_0=0$ & $0.781 \pm 0.055$ & $0.251 \pm 0.011$ & $0.51 \pm 0.05$ & $0.713 \pm 0.063$ & $0.187 \pm 0.010$ & $0.40 \pm 0.05$ & $0.77 \pm 0.03$ \\
+adaptive D-opt & $0.804 \pm 0.039$ & $0.282 \pm 0.011$ & $0.62 \pm 0.03$ & $0.693 \pm 0.062$ & $0.171 \pm 0.017$ & $0.42 \pm 0.07$ & $0.78 \pm 0.05$ \\
+adaptive A-opt & $0.754 \pm 0.040$ & $0.251 \pm 0.017$ & $0.50 \pm 0.08$ & $0.730 \pm 0.049$ & $0.196 \pm 0.010$ & $0.36 \pm 0.07$ & $0.79 \pm 0.08$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Prediction error $\|X(\hat\theta-\theta^*)\|/\|X\theta^*\|$ over the shopper's 30-car catalog (median); top-1 = share of shoppers with $\arg\max_i x_i^\top\hat\theta=\arg\max_i x_i^\top\theta^*$. Median over 40 shoppers per seed, mean $\pm$ std over 5 seeds.}
+\end{table}

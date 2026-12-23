@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Static designs vs.\ adaptive rules (synthetic, pairs with outside option, $d=4$, $T=300$).}
+\label{tab:benchmark}
+\begin{tabular}{lccccc}
+\toprule
+rule & rel.\ err @50 & rel.\ err @300 & questions (rel.\ $<0.25$) & frac.\ never & questions (abs.\ $<0.5$) \\
+\midrule
+uniform (random pairs) & $0.306 \pm 0.019$ & $0.139 \pm 0.008$ & $131.8 \pm 11.8$ & $0.05 \pm 0.05$ & $95.8 \pm 15.6$ \\
+popularity, $\theta_0=\theta^*$ & $0.325 \pm 0.007$ & $0.151 \pm 0.008$ & $162.3 \pm 31.4$ & $0.12 \pm 0.05$ & $112.5 \pm 23.4$ \\
+popularity, $\|\theta_0-\theta^*\|=1$ & $0.354 \pm 0.034$ & $0.159 \pm 0.016$ & $160.7 \pm 13.1$ & $0.15 \pm 0.06$ & $121.5 \pm 10.2$ \\
+static A-opt, $\theta_0=\theta^*$ (oracle) & $0.252 \pm 0.017$ & $0.104 \pm 0.005$ & $68.3 \pm 4.0$ & $0.01 \pm 0.01$ & $50.3 \pm 5.0$ \\
+static A-opt, $\|\theta_0-\theta^*\|=0.5$ & $0.248 \pm 0.021$ & $0.100 \pm 0.008$ & $67.3 \pm 7.9$ & $0.02 \pm 0.02$ & $49.9 \pm 4.9$ \\
+static A-opt, $\|\theta_0-\theta^*\|=1$ & $0.265 \pm 0.022$ & $0.107 \pm 0.006$ & $88.2 \pm 12.9$ & $0.03 \pm 0.03$ & $59.7 \pm 10.7$ \\
+static A-opt, $\|\theta_0-\theta^*\|=2$ & $0.302 \pm 0.025$ & $0.129 \pm 0.010$ & $117.6 \pm 16.3$ & $0.07 \pm 0.05$ & $83.5 \pm 8.9$ \\
+static A-opt, $\theta_0=0$ & $0.275 \pm 0.019$ & $0.118 \pm 0.016$ & $96.1 \pm 11.3$ & $0.06 \pm 0.04$ & $67.6 \pm 12.3$ \\
+adaptive D-opt & $0.239 \pm 0.021$ & $0.104 \pm 0.007$ & $78.2 \pm 7.4$ & $0.02 \pm 0.02$ & $57.9 \pm 13.4$ \\
+adaptive A-opt & $0.224 \pm 0.022$ & $0.097 \pm 0.011$ & $70.3 \pm 8.8$ & $0.01 \pm 0.03$ & $46.2 \pm 8.9$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Each entry: median over 40 shoppers per seed, mean $\pm$ std over 5 seeds. ``Questions'' = first $T$ after which the relative error $\|\hat\theta-\theta^*\|/\|\theta^*\|$ stays below 0.25. Last column: the earlier absolute-error criterion $\|\hat\theta-\theta^*\|<0.5$.}
+\end{table}

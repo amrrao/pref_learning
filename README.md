@@ -40,6 +40,7 @@ Python 3.11 was used. `run.py` pins BLAS/OpenMP to one thread per process. Each 
 | `python run.py --exp ddm` | Task 6: DDM sampler check, experiments 6A and 6B | `results/ddm/` | ~8 min |
 | `python run.py --exp all` | everything above | | ~25 min |
 | `python run.py --exp all --quick` | smoke test: 2 seeds × 8 shoppers × T = 100 | `results/quick/` | ~40 s |
+| `python make_paper_assets.py` | LaTeX (booktabs) tables and vector PDF figures from saved results (no re-run) | `results/latex/`, `results/figures/` | ~10 s |
 
 Options: `--seeds 0 1 2 3 4`, `--shoppers 40`, `--T 300`, `--workers N`, `--out DIR`.
 
@@ -55,6 +56,7 @@ the legacy check needs.
 
 ```
 run.py                     entry point
+make_paper_assets.py       paper tables (LaTeX) and figures (PDF)
 prefsim/model.py           MNL-with-outside-option choice model, Fisher information, MAP fit, synthetic world
 prefsim/designs.py         design criteria, Frank-Wolfe static designs, random/exhaustive/greedy rules
 prefsim/experiments.py     runners, metrics (absolute, relative, prediction, top-1), tables (Tasks 1-5)
@@ -65,8 +67,12 @@ prefsim/ddm_experiments.py experiments 6A and 6B
 prefsim/plots.py           figures
 tests/                     unit tests
 sim_v1.py                  original v1 simulation (kept for the reproduction check)
-data/imports-85.*          UCI Automobile data (Schlimmer 1987; CC BY 4.0)
+data/imports-85.*          UCI Automobile data (Schlimmer 1985, doi:10.24432/C5B01C; CC BY 4.0)
 ```
+
+## Data citation
+
+Schlimmer, J. (1985). Automobile [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5B01C
 
 ## License
 

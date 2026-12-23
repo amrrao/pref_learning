@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Best-of-$k$ assortments (synthetic, $d=4$, $T=300$).}
+\label{tab:bestofk}
+\begin{tabular}{llccccc}
+\toprule
+rule & $k$ & rel.\ err @10 & rel.\ err @50 & rel.\ err @300 & questions & products viewed \\
+\midrule
+random & 2 & $0.567 \pm 0.056$ & $0.319 \pm 0.030$ & $0.137 \pm 0.006$ & $116.7 \pm 4.5$ & $233 \pm 9$ \\
+random & 3 & $0.534 \pm 0.032$ & $0.276 \pm 0.036$ & $0.124 \pm 0.012$ & $91.0 \pm 19.0$ & $273 \pm 57$ \\
+random & 5 & $0.475 \pm 0.015$ & $0.245 \pm 0.024$ & $0.107 \pm 0.011$ & $69.7 \pm 9.7$ & $348 \pm 49$ \\
+random & 10 & $0.431 \pm 0.017$ & $0.230 \pm 0.006$ & $0.095 \pm 0.009$ & $59.7 \pm 4.0$ & $597 \pm 40$ \\
+random & 15 & $0.399 \pm 0.027$ & $0.224 \pm 0.022$ & $0.090 \pm 0.005$ & $54.1 \pm 6.8$ & $812 \pm 102$ \\
+adaptive D-opt & 2 (exh.) & $0.423 \pm 0.043$ & $0.239 \pm 0.021$ & $0.104 \pm 0.007$ & $78.2 \pm 7.4$ & $156 \pm 15$ \\
+adaptive D-opt & 3 (exh.) & $0.380 \pm 0.017$ & $0.215 \pm 0.015$ & $0.090 \pm 0.013$ & $60.6 \pm 18.8$ & $182 \pm 56$ \\
+adaptive D-opt & 5 (greedy) & $0.378 \pm 0.031$ & $0.198 \pm 0.013$ & $0.089 \pm 0.010$ & $47.8 \pm 11.1$ & $239 \pm 55$ \\
+adaptive D-opt & 10 (greedy) & $0.354 \pm 0.026$ & $0.171 \pm 0.012$ & $0.073 \pm 0.007$ & $35.9 \pm 6.8$ & $359 \pm 68$ \\
+adaptive D-opt & 15 (greedy) & $0.349 \pm 0.028$ & $0.179 \pm 0.017$ & $0.076 \pm 0.004$ & $36.0 \pm 2.8$ & $540 \pm 41$ \\
+adaptive A-opt & 2 (exh.) & $0.419 \pm 0.029$ & $0.224 \pm 0.022$ & $0.097 \pm 0.011$ & $70.3 \pm 8.8$ & $141 \pm 18$ \\
+adaptive A-opt & 3 (exh.) & $0.416 \pm 0.036$ & $0.209 \pm 0.012$ & $0.088 \pm 0.009$ & $52.8 \pm 5.4$ & $158 \pm 16$ \\
+adaptive A-opt & 5 (greedy) & $0.367 \pm 0.023$ & $0.183 \pm 0.019$ & $0.082 \pm 0.006$ & $39.9 \pm 6.3$ & $200 \pm 31$ \\
+adaptive A-opt & 10 (greedy) & $0.340 \pm 0.027$ & $0.174 \pm 0.021$ & $0.077 \pm 0.007$ & $32.8 \pm 4.6$ & $328 \pm 46$ \\
+adaptive A-opt & 15 (greedy) & $0.356 \pm 0.018$ & $0.176 \pm 0.005$ & $0.074 \pm 0.004$ & $35.2 \pm 2.5$ & $528 \pm 37$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Each entry: median over 40 shoppers per seed, mean $\pm$ std over 5 seeds. ``Questions'' = first $T$ after which the relative error $\|\hat\theta-\theta^*\|/\|\theta^*\|$ stays below 0.25. Products viewed $= k \times$ questions. Adaptive subsets: exhaustive search for $k\le3$, greedy (heuristic, no optimality guarantee) for $k\ge5$.}
+\end{table}

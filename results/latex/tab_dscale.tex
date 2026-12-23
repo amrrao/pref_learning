@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Questions to reach the threshold vs.\ number of features $d$ (synthetic, $T=600$).}
+\label{tab:dscale}
+\begin{tabular}{cccccc}
+\toprule
+$d$ & median $\|\theta^*\|$ & uniform, abs.\ 0.5 & adaptive A, abs.\ 0.5 & uniform, rel.\ 0.25 & adaptive A, rel.\ 0.25 \\
+\midrule
+2 & 1.55 & $38.1 \pm 7.8$ & $18.4 \pm 3.1$ & $74.3 \pm 11.2$ & $33.6 \pm 3.9$ \\
+4 & 1.72 & $95.8 \pm 15.6$ & $46.2 \pm 8.9$ & $132.3 \pm 11.6$ & $70.3 \pm 8.8$ \\
+6 & 1.85 & $136.2 \pm 13.6$ & $80.5 \pm 5.3$ & $156.0 \pm 16.6$ & $101.5 \pm 22.7$ \\
+8 & 1.98 & $246.4 \pm 35.5$ & $133.2 \pm 9.3$ & $248.2 \pm 35.8$ & $137.3 \pm 13.5$ \\
+12 & 2.20 & $435.6 \pm 53.5$ & $286.6 \pm 22.5$ & $368.2 \pm 29.6$ & $247.7 \pm 13.5$ \\
+16 & 2.46 & n.r.\ (5/5) & $521.5 \pm 25.0$ & n.r.\ (2/5) & $376.9 \pm 14.9$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Questions until the error stays below the threshold; median over 40 shoppers per seed, mean $\pm$ std over 5 seeds. n.r.\ ($m/5$): the per-seed median was not reached within $T$ in $m$ of 5 seeds.}
+\end{table}
